@@ -1,0 +1,32 @@
+{
+  "rice": {
+    "image": "https://example.com/images/rice.png",
+    "en": "1. Rice requires plenty of water.\n2. Fertile alluvial soil is ideal.\n3. Best grown in wet regions.\n4. Needs regular irrigation.\n5. Sensitive to drought.\n6. Prefers warm temperatures.\n7. Protect from pests and diseases.\n8. Harvest when grains turn golden.",
+    "ta": "1. அரிசிக்கு அதிகமான நீர் தேவை.\n2. உரமுள்ள நிலம் சிறந்தது.\n3. ஈரமான பகுதிகளில் சிறப்பாக வளரும்.\n4. அடிக்கடி நீர் வழங்க வேண்டும்.\n5. வறட்சியை விரும்பாது.\n6. வெப்பமான வானிலை விரும்புகிறது.\n7. பூச்சிகள் மற்றும் நோய்களிலிருந்து பாதுகாப்பு.\n8. தானியங்கள் பொன் நிறம் அடைந்த போது அறுவடை செய்யவும்."
+  },
+  "maize": {
+    "image": "https://example.com/images/maize.png",
+    "en": "1. Maize prefers warm weather.\n2. Needs well-drained soil.\n3. Plant in sunny locations.\n4. Moderate water required.\n5. Fertilize regularly.\n6. Protect from birds.\n7. Suitable for tropical climates.\n8. Harvest when kernels are firm.",
+    "ta": "1. மக்காச்சோளம் வெப்பமான வானிலை விரும்புகிறது.\n2. நன்கு வடிகட்டும் மண் தேவை.\n3. சூரிய வெளிச்சம் நிறைந்த இடங்களில் நடவு செய்யவும்.\n4. சராசரி நீர் அளவு தேவையானது.\n5. அடிக்கடி உரம் விட்டு வளர்க்கவும்.\n6. பறவைகளிலிருந்து பாதுகாப்பு.\n7. திராவக காலநிலைக்கு ஏற்றது.\n8. தானியங்கள் கடினமாகும் போது அறுவடை செய்யவும்."
+  },
+  "chickpea": {
+    "image": "https://example.com/images/chickpea.png",
+    "en": "1. Chickpeas grow well in semi-arid climates.\n2. Needs well-drained soil.\n3. Plant in cool weather.\n4. Avoid waterlogging.\n5. Fertilize with nitrogen.\n6. Protect from pests.\n7. Can be rotated with cereals.\n8. Harvest when pods are dry.",
+    "ta": "1. கெட்டுக்கொட்டைகள் அரை வறண்ட காலநிலைகளில் வளரும்.\n2. நன்கு வடிகட்டும் மண் தேவை.\n3. குளிர்ந்த காலத்தில் நடவு செய்யவும்.\n4. நீரை நிலைத்து வைக்காதே.\n5. நைட்ரஜன் உரம் வழங்கவும்.\n6. பூச்சிகளிலிருந்து பாதுகாப்பு.\n7. வகைகள் மற்றும் தனியார் பயிர்களுடன் சுழற்சி செய்யலாம்.\n8. பாட்டிகள் வறண்ட போது அறுவடை செய்யவும்."
+  },
+  "kidneybeans": {
+    "image": "https://example.com/images/kidneybeans.png",
+    "en": "1. Kidney beans require moderate rainfall.\n2. Fertile loamy soil is best.\n3. Plant in sunny locations.\n4. Needs regular watering.\n5. Protect from pests.\n6. Use support for climbing varieties.\n7. Suitable for subtropical climates.\n8. Harvest when pods are fully matured.",
+    "ta": "1. சுண்டைக்காய் பருப்பு சராசரி மழை விரும்புகிறது.\n2. உரமுள்ள லோம் மண் சிறந்தது.\n3. சூரிய வெளிச்சம் நிறைந்த இடங்களில் நடவு செய்யவும்.\n4. அடிக்கடி நீர் அளிக்கவும்.\n5. பூச்சிகளிலிருந்து பாதுகாப்பு.\n6. ஏறக்கூடிய வகைகளுக்கு ஆதரவு கொடுக்கவும்.\n7. துணைத்திராவக காலநிலைக்கு ஏற்றது.\n8. பாட்டிகள் முழுமையாக வளர்ந்த போது அறுவடை செய்யவும்."
+  },
+  "pigeonpeas": {
+    "image": "https://example.com/images/pigeonpeas.png",
+    "en": "1. Pigeon peas grow well in tropical and semi-arid climates.\n2. Well-drained soil is essential.\n3. Plant in sunny locations.\n4. Moderate water required.\n5. Fertilize with phosphorus.\n6. Protect from pests.\n7. Can fix nitrogen in soil.\n8. Harvest when pods are dry.",
+    "ta": "1. திளை பருப்பு திராவக மற்றும் அரை வறண்ட காலநிலைகளில் வளரும்.\n2. நன்கு வடிகட்டும் மண் அவசியம்.\n3. சூரிய வெளிச்சம் நிறைந்த இடங்களில் நடவு செய்யவும்.\n4. சராசரி நீர் அளவு தேவையானது.\n5. பாஸ்பரஸ் உரம் வழங்கவும்.\n6. பூச்சிகளிலிருந்து பாதுகாப்பு.\n7. மண்ணில் நைட்ரஜன் சேர்க்க உதவும்.\n8. பாட்டிகள் வறண்ட போது அறுவடை செய்யவும்."
+  },
+  "mothbeans": {
+    "image": "https://example.com/images/mothbeans.png",
+    "en": "1. Moth beans thrive in dry, sandy soils.\n2. Minimal water required.\n3. Plant in warm climates.\n4. Fertilize lightly.\n5. Protect from pests.\n6. Drought-tolerant crop.\n7. Suitable for intercropping.\n8. Harvest when pods mature.",
+    "ta": "1. மொத் பீன்கள் வறண்ட மணல் மண்ணில் வளரும்.\n2. குறைந்த நீர் அளவு தேவையானது.\n3. வெப்பமான காலநிலைகளில் நடவு செய்யவும்.\n4. சற்று உரம் அளிக்கவும்.\n5. பூச்சிகளிலிருந்து பாதுகாப்பு.\n6. வறட்சிக்கு ஏற்ற பயிர்.\n7. இணை பயிர் சாகுபடி செய்ய ஏற்றது.\n8. பாட்டிகள் வளர்ந்த போது அறுவடை செய்யவும்."
+  }
+}
