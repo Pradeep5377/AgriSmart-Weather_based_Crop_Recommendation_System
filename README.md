@@ -17,7 +17,12 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-ML-green?style=flat-square)
 ![OpenWeather API](https://img.shields.io/badge/OpenWeather-API-orange?style=flat-square)
-
+![IoT](https://img.shields.io/badge/IoT-Enabled-success?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-blue?style=flat-square)
+![Vercel](https://img.shields.io/badge/Frontend-Vercel-000000?style=flat-square&logo=vercel)
+![Render](https://img.shields.io/badge/Backend-Render-46E3B7?style=flat-square&logo=render)
+![Bilingual](https://img.shields.io/badge/Language-English%20%7C%20Tamil-purple?style=flat-square)
+![Responsive](https://img.shields.io/badge/UI-Responsive-blueviolet?style=flat-square)
 </p>
 
 ---
