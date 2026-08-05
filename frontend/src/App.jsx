@@ -1,6 +1,7 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
+import { Analytics } from "@vercel/analytics/react";
 import "react-toastify/dist/ReactToastify.css";
 
 import Home from "./pages/Home";
@@ -27,6 +28,8 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/recommend" element={<RecommendPage />} />
       </Routes>
+      
+      <Analytics />
     </Router>
   );
 }
