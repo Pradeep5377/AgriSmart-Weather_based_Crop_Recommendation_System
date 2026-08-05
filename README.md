@@ -53,7 +53,7 @@ AgriSmart is a **bilingual (English & Tamil)** smart agriculture web application
 ## ⚙️ Run Locally
 
 ```bash
-git clone https://github.com/Pradeep5377/AgriSmart.git
+git clone https://github.com/Pradeep5377/AgriSmart-Weather_based_Crop_Recommendation_System.git
 
 cd backend
 pip install -r requirements.txt
