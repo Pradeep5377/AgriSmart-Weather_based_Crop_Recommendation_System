@@ -16,14 +16,15 @@ AgriSmart is an IoT-based crop recommendation system that helps farmers identify
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React.js
+- ![React](https://img.shields.io/badge/React-18-blue)
 - HTML
 - CSS
 - JavaScript
 
 ### Backend
-- Flask
-- Python
+- ![Flask](https://img.shields.io/badge/Flask-3.0-green)
+- ![Python](https://img.shields.io/badge/Python-3.11-blue)
+
 
 ### Machine Learning
 - Scikit-learn
@@ -196,15 +197,6 @@ Add screenshots of:
 GitHub: https://github.com/Pradeep5377
 
 ---
-
-
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-
-![Flask](https://img.shields.io/badge/Flask-3.0-green)
-
-![React](https://img.shields.io/badge/React-18-blue)
-
-![Machine Learning](https://img.shields.io/badge/ML-Scikit--Learn-orange)
 
 ![Arduino](https://img.shields.io/badge/Arduino-Serial%20Communication-teal)
 
